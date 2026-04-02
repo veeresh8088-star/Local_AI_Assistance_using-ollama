@@ -168,6 +168,7 @@ def push_history_event(chat_id: int, user_message: str, bot_response: str, creat
         history_subscribers.remove(q)
 
 
+
 # =========================
 # HEALTH CHECK
 # =========================
