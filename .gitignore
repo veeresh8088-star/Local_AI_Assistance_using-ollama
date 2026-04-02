@@ -1,1 +1,4 @@
-workshop-data.zip
+venv/
+__pycache__/
+*.pyc
+.env
